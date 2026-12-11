@@ -1,0 +1,58 @@
+{
+  "rows_total": 161089,
+  "rows_train": 128871,
+  "rows_valid": 16109,
+  "rows_test": 16109,
+  "missing_counts": {
+    "peptide": 0,
+    "length": 0,
+    "ap_norm": 39468,
+    "ap_raw": 39468,
+    "is_assembled": 67447,
+    "hydrophobic_moment_norm": 80248,
+    "hydrophobic_moment_raw": 80248,
+    "net_charge_norm": 80248,
+    "net_charge_raw": 80248,
+    "has_beta_sheet_content": 80248,
+    "aromatic_ratio": 0,
+    "hydrophobic_ratio": 0,
+    "net_charge_recomputed": 0,
+    "beta_propensity": 0,
+    "beta_amphiphilicity": 0,
+    "net_charge_recomputed_norm": 0,
+    "has_length": 0,
+    "has_ap": 0,
+    "has_sa_label": 0,
+    "has_hydrophobic_moment": 0,
+    "has_net_charge_original": 0,
+    "has_beta_sheet_content_label": 0,
+    "has_recomputed_descriptors": 0,
+    "split": 0
+  },
+  "mask_counts": {
+    "has_length": 161089,
+    "has_ap": 121621,
+    "has_sa_label": 93642,
+    "has_hydrophobic_moment": 80841,
+    "has_net_charge_original": 80841,
+    "has_beta_sheet_content_label": 80841,
+    "has_recomputed_descriptors": 161089
+  },
+  "split_sa_counts": {
+    "train": {
+      "nan": 53875,
+      "1.0": 50679,
+      "0.0": 24317
+    },
+    "valid": {
+      "nan": 6806,
+      "1.0": 6288,
+      "0.0": 3015
+    },
+    "test": {
+      "nan": 6766,
+      "1.0": 6325,
+      "0.0": 3018
+    }
+  }
+}

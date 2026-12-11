@@ -1,0 +1,63 @@
+{
+  "norm": {
+    "source": "normalized",
+    "raw_rows": 161120,
+    "invalid_sequence_rows_removed": 0,
+    "rows_before_dedup": 161120,
+    "rows_after_dedup": 161089,
+    "duplicate_rows_removed": 31,
+    "conflicting_duplicate_values": {
+      "ap": 15,
+      "is_assembled": 0,
+      "hydrophobic_moment": 0,
+      "has_beta_sheet_content": 0,
+      "net_charge": 0,
+      "length": 0
+    }
+  },
+  "raw": {
+    "source": "raw",
+    "raw_rows": 161120,
+    "invalid_sequence_rows_removed": 0,
+    "rows_before_dedup": 161120,
+    "rows_after_dedup": 161089,
+    "duplicate_rows_removed": 31,
+    "conflicting_duplicate_values": {
+      "ap": 15,
+      "is_assembled": 0,
+      "hydrophobic_moment": 0,
+      "has_beta_sheet_content": 0,
+      "net_charge": 0,
+      "length": 0
+    }
+  },
+  "master_rows": 161089,
+  "master_unique_peptides": 161089,
+  "missing_counts": {
+    "peptide": 0,
+    "length": 0,
+    "ap_norm": 39468,
+    "ap_raw": 39468,
+    "is_assembled": 67447,
+    "hydrophobic_moment_norm": 80248,
+    "hydrophobic_moment_raw": 80248,
+    "net_charge_norm": 80248,
+    "net_charge_raw": 80248,
+    "has_beta_sheet_content": 80248
+  },
+  "length_counts": {
+    "3": 8000,
+    "4": 17578,
+    "5": 33904,
+    "6": 30785,
+    "7": 18656,
+    "8": 16640,
+    "9": 16080,
+    "10": 19446
+  },
+  "is_assembled_counts": {
+    "<NA>": 67447,
+    "1.0": 63292,
+    "0.0": 30350
+  }
+}

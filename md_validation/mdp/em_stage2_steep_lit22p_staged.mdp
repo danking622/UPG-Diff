@@ -1,0 +1,16 @@
+integrator               = steep
+emtol                    = 500.0
+emstep                   = 0.005
+nsteps                   = 50000
+
+cutoff-scheme            = Verlet
+nstlist                  = 10
+pbc                      = xyz
+coulombtype              = reaction-field
+rcoulomb                 = 1.2
+epsilon_r                = 2.5
+epsilon_rf               = 0
+vdw_type                 = cutoff
+rvdw                     = 1.2
+
+constraints              = none

@@ -1,0 +1,38 @@
+{
+  "data": {
+    "train_csv": "data/processed/train.csv",
+    "valid_csv": "data/processed/valid.csv",
+    "max_length": 10
+  },
+  "model": {
+    "hidden_dim": 256,
+    "num_layers": 4,
+    "num_heads": 8,
+    "dropout": 0.1,
+    "timesteps": 100,
+    "condition_dim": 8,
+    "condition_hidden_dim": 128,
+    "descriptor_dim": 5,
+    "num_condition_sources": 4
+  },
+  "loss": {
+    "lambda_ap": 0.1
+  },
+  "posterior": {
+    "checkpoint": "checkpoints/condition_posterior/condition_posterior_best.pt"
+  },
+  "training": {
+    "pretrain_checkpoint": "checkpoints/pretrain_diffusion.pt",
+    "epochs": 100,
+    "batch_size": 256,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.00001,
+    "seed": 42,
+    "num_workers": 0,
+    "device": "auto",
+    "save_dir": "checkpoints/uncertainty_gated",
+    "save_name": "uncertainty_gated_best.pt",
+    "ap_synthetic_hide_probability": 0.2,
+    "log_every": 100
+  }
+}

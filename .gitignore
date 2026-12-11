@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large datasets, model checkpoints & generated outputs (host on Zenodo / download externally)
+data/raw/
+data/processed/*.csv
+data/processed/*.csv.gz
+!data/processed/processed_splits.zip
+checkpoints/
+results/
+external/
+
+# Molecular dynamics trajectories & intermediate GROMACS binaries
+md_validation/assets/
+md_validation/runs/
+*.xtc
+*.trr
+*.tpr
+*.cpt
+*.edr
+*.gro
+*.log
+*.npz
+#*#

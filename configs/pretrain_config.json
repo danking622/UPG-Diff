@@ -1,0 +1,26 @@
+{
+  "data": {
+    "train_csv": "data/processed/train.csv",
+    "valid_csv": "data/processed/valid.csv",
+    "max_length": 10
+  },
+  "model": {
+    "hidden_dim": 256,
+    "num_layers": 4,
+    "num_heads": 8,
+    "dropout": 0.1,
+    "timesteps": 100
+  },
+  "training": {
+    "epochs": 20,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "seed": 42,
+    "num_workers": 0,
+    "device": "auto",
+    "save_dir": "checkpoints",
+    "save_name": "pretrain_diffusion.pt",
+    "log_every": 100
+  }
+}

@@ -1,0 +1,30 @@
+integrator               = md
+dt                       = 0.001
+nsteps                   = 20000
+
+nstxout-compressed       = 5000
+nstenergy                = 1000
+nstlog                   = 1000
+
+continuation             = no
+gen_vel                  = yes
+gen_temp                 = 310
+gen_seed                 = -1
+
+cutoff-scheme            = Verlet
+nstlist                  = 10
+pbc                      = xyz
+coulombtype              = reaction-field
+rcoulomb                 = 1.2
+epsilon_r                = 2.5
+epsilon_rf               = 0
+vdw_type                 = cutoff
+rvdw                     = 1.2
+
+tcoupl                   = v-rescale
+tc-grps                  = system
+tau_t                    = 2.0
+ref_t                    = 310
+
+pcoupl                   = no
+constraints              = none

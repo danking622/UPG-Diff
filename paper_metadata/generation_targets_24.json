@@ -1,0 +1,386 @@
+[
+  {
+    "target_id": "L5_P1",
+    "reference": {
+      "peptide": "QIHCY",
+      "length": "5",
+      "ap_norm": "0.4175448645658947",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.2",
+      "hydrophobic_ratio": "0.4",
+      "net_charge_recomputed_norm": "0.5625",
+      "beta_propensity": "1.246",
+      "beta_amphiphilicity": "6.166666666666666"
+    }
+  },
+  {
+    "target_id": "L5_P2",
+    "reference": {
+      "peptide": "LKATW",
+      "length": "5",
+      "ap_norm": "0.5167742247207427",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.0940940940940941",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.2",
+      "hydrophobic_ratio": "0.6",
+      "net_charge_recomputed_norm": "0.5625",
+      "beta_propensity": "1.086",
+      "beta_amphiphilicity": "3.8666666666666663"
+    }
+  },
+  {
+    "target_id": "L5_P3",
+    "reference": {
+      "peptide": "RHFVY",
+      "length": "5",
+      "ap_norm": "0.6107318238592697",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.0400400400400399",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.4",
+      "hydrophobic_ratio": "0.6",
+      "net_charge_recomputed_norm": "0.625",
+      "beta_propensity": "1.27",
+      "beta_amphiphilicity": "1.5"
+    }
+  },
+  {
+    "target_id": "L5_P4",
+    "reference": {
+      "peptide": "YLGYI",
+      "length": "5",
+      "ap_norm": "0.6636761221756304",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.4",
+      "hydrophobic_ratio": "0.8",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "1.318",
+      "beta_amphiphilicity": "0.31666666666666676"
+    }
+  },
+  {
+    "target_id": "L6_P1",
+    "reference": {
+      "peptide": "HCAYNK",
+      "length": "6",
+      "ap_norm": "0.389991371370505",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.16666666666666666",
+      "hydrophobic_ratio": "0.3333333333333333",
+      "net_charge_recomputed_norm": "0.625",
+      "beta_propensity": "0.9983333333333334",
+      "beta_amphiphilicity": "0.7333333333333335"
+    }
+  },
+  {
+    "target_id": "L6_P2",
+    "reference": {
+      "peptide": "DLWMRV",
+      "length": "6",
+      "ap_norm": "0.4656654207937418",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.16666666666666666",
+      "hydrophobic_ratio": "0.6666666666666666",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "1.1483333333333332",
+      "beta_amphiphilicity": "6.266666666666666"
+    }
+  },
+  {
+    "target_id": "L6_P3",
+    "reference": {
+      "peptide": "CPSWWS",
+      "length": "6",
+      "ap_norm": "0.5665222943151133",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.3333333333333333",
+      "hydrophobic_ratio": "0.3333333333333333",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "0.9966666666666667",
+      "beta_amphiphilicity": "1.3666666666666665"
+    }
+  },
+  {
+    "target_id": "L6_P4",
+    "reference": {
+      "peptide": "MIFMAF",
+      "length": "6",
+      "ap_norm": "0.6220054211661199",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.3333333333333333",
+      "hydrophobic_ratio": "1.0",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "1.215",
+      "beta_amphiphilicity": "0.8999999999999999"
+    }
+  },
+  {
+    "target_id": "L7_P1",
+    "reference": {
+      "peptide": "TVPNDRN",
+      "length": "7",
+      "ap_norm": "0.3479602965982244",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.2745602745602746",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.0",
+      "hydrophobic_ratio": "0.14285714285714285",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "0.9557142857142855",
+      "beta_amphiphilicity": "1.0583333333333336"
+    }
+  },
+  {
+    "target_id": "L7_P2",
+    "reference": {
+      "peptide": "NKRMPFS",
+      "length": "7",
+      "ap_norm": "0.4104266125090033",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.14285714285714285",
+      "hydrophobic_ratio": "0.2857142857142857",
+      "net_charge_recomputed_norm": "0.625",
+      "beta_propensity": "0.8985714285714286",
+      "beta_amphiphilicity": "2.8666666666666667"
+    }
+  },
+  {
+    "target_id": "L7_P3",
+    "reference": {
+      "peptide": "FTFHTQT",
+      "length": "7",
+      "ap_norm": "0.4672141724278933",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.2857142857142857",
+      "hydrophobic_ratio": "0.2857142857142857",
+      "net_charge_recomputed_norm": "0.5625",
+      "beta_propensity": "1.1857142857142855",
+      "beta_amphiphilicity": "3.5166666666666666"
+    }
+  },
+  {
+    "target_id": "L7_P4",
+    "reference": {
+      "peptide": "WYVCAYH",
+      "length": "7",
+      "ap_norm": "0.5240940536353812",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.42857142857142855",
+      "hydrophobic_ratio": "0.7142857142857143",
+      "net_charge_recomputed_norm": "0.5625",
+      "beta_propensity": "1.2714285714285716",
+      "beta_amphiphilicity": "0.5083333333333334"
+    }
+  },
+  {
+    "target_id": "L8_P1",
+    "reference": {
+      "peptide": "GEMVCCLS",
+      "length": "8",
+      "ap_norm": "0.3309240286225575",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.1826826826826826",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.0",
+      "hydrophobic_ratio": "0.375",
+      "net_charge_recomputed_norm": "0.4375",
+      "beta_propensity": "1.0375",
+      "beta_amphiphilicity": "1.3499999999999999"
+    }
+  },
+  {
+    "target_id": "L8_P2",
+    "reference": {
+      "peptide": "HCWRMDNK",
+      "length": "8",
+      "ap_norm": "0.3877115885414475",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.2733983983983984",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.125",
+      "hydrophobic_ratio": "0.25",
+      "net_charge_recomputed_norm": "0.625",
+      "beta_propensity": "0.9475",
+      "beta_amphiphilicity": "0.9249999999999998"
+    }
+  },
+  {
+    "target_id": "L8_P3",
+    "reference": {
+      "peptide": "RWVRCLES",
+      "length": "8",
+      "ap_norm": "0.4388203924684484",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.125",
+      "hydrophobic_ratio": "0.375",
+      "net_charge_recomputed_norm": "0.5625",
+      "beta_propensity": "1.0675",
+      "beta_amphiphilicity": "0.27500000000000013"
+    }
+  },
+  {
+    "target_id": "L8_P4",
+    "reference": {
+      "peptide": "LYFGKQFD",
+      "length": "8",
+      "ap_norm": "0.486315442582429",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.0581831831831831",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.375",
+      "hydrophobic_ratio": "0.5",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "1.0825",
+      "beta_amphiphilicity": "3.55"
+    }
+  },
+  {
+    "target_id": "L9_P1",
+    "reference": {
+      "peptide": "VKHACKKWG",
+      "length": "9",
+      "ap_norm": "0.3278265253542544",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.09009009009009",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.1111111111111111",
+      "hydrophobic_ratio": "0.3333333333333333",
+      "net_charge_recomputed_norm": "0.75",
+      "beta_propensity": "0.9922222222222222",
+      "beta_amphiphilicity": "1.5650000000000002"
+    }
+  },
+  {
+    "target_id": "L9_P2",
+    "reference": {
+      "peptide": "THNMVHRQN",
+      "length": "9",
+      "ap_norm": "0.3768703271023866",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.2263374485596707",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.0",
+      "hydrophobic_ratio": "0.2222222222222222",
+      "net_charge_recomputed_norm": "0.6875",
+      "beta_propensity": "1.0544444444444445",
+      "beta_amphiphilicity": "0.3999999999999999"
+    }
+  },
+  {
+    "target_id": "L9_P3",
+    "reference": {
+      "peptide": "QPYVSNYME",
+      "length": "9",
+      "ap_norm": "0.4238491266716501",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.2222222222222222",
+      "hydrophobic_ratio": "0.4444444444444444",
+      "net_charge_recomputed_norm": "0.4375",
+      "beta_propensity": "1.0388888888888888",
+      "beta_amphiphilicity": "2.3299999999999996"
+    }
+  },
+  {
+    "target_id": "L9_P4",
+    "reference": {
+      "peptide": "YDAMLCFKY",
+      "length": "9",
+      "ap_norm": "0.466181671338459",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.3333333333333333",
+      "hydrophobic_ratio": "0.6666666666666666",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "1.1077777777777778",
+      "beta_amphiphilicity": "1.91"
+    }
+  },
+  {
+    "target_id": "L10_P1",
+    "reference": {
+      "peptide": "GKQDCWRLGT",
+      "length": "10",
+      "ap_norm": "0.3706753205657804",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.1356356356356355",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.1",
+      "hydrophobic_ratio": "0.2",
+      "net_charge_recomputed_norm": "0.5625",
+      "beta_propensity": "0.986",
+      "beta_amphiphilicity": "0.21999999999999997"
+    }
+  },
+  {
+    "target_id": "L10_P2",
+    "reference": {
+      "peptide": "TAPWQTCTCA",
+      "length": "10",
+      "ap_norm": "0.4212678739480642",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.1",
+      "hydrophobic_ratio": "0.3",
+      "net_charge_recomputed_norm": "0.5",
+      "beta_propensity": "1.063",
+      "beta_amphiphilicity": "0.42000000000000004"
+    }
+  },
+  {
+    "target_id": "L10_P3",
+    "reference": {
+      "peptide": "WFEHCHRRSL",
+      "length": "10",
+      "ap_norm": "0.4697954251514793",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "",
+      "has_hydrophobic_moment": "0",
+      "aromatic_ratio": "0.2",
+      "hydrophobic_ratio": "0.3",
+      "net_charge_recomputed_norm": "0.6875",
+      "beta_propensity": "0.9960000000000001",
+      "beta_amphiphilicity": "0.5799999999999996"
+    }
+  },
+  {
+    "target_id": "L10_P4",
+    "reference": {
+      "peptide": "NAVYIYWWDT",
+      "length": "10",
+      "ap_norm": "0.5183229763548943",
+      "has_ap": "1",
+      "hydrophobic_moment_norm": "0.1746746746746747",
+      "has_hydrophobic_moment": "1",
+      "aromatic_ratio": "0.4",
+      "hydrophobic_ratio": "0.7",
+      "net_charge_recomputed_norm": "0.4375",
+      "beta_propensity": "1.2429999999999999",
+      "beta_amphiphilicity": "0.6400000000000001"
+    }
+  }
+]

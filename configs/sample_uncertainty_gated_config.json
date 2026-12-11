@@ -1,0 +1,28 @@
+{
+  "checkpoint": "checkpoints/uncertainty_gated/uncertainty_gated_best.pt",
+  "interval_json": "data/processed/positive_descriptor_intervals.json",
+  "output_csv": "results/generated/uncertainty_gated_candidates.csv",
+  "max_length": 10,
+  "timesteps": 100,
+  "lengths": [5, 6, 7, 8, 9, 10],
+  "samples_per_length": 1000,
+  "batch_size": 256,
+  "seed": 42,
+  "device": "auto",
+  "temperature": 1.0,
+  "guidance": {
+    "enabled": true,
+    "mode": "target",
+    "gamma_max": 0.2,
+    "start_fraction": 0.0,
+    "normalize_gradient": true,
+    "target_weight": 1.0,
+    "interval_weight": 0.25,
+    "max_grad_norm": 1.0,
+    "interval": "q10_q90"
+  },
+  "target_condition": {
+    "ap_quantile": "q75",
+    "descriptor_quantile": "median"
+  }
+}

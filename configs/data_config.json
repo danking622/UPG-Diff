@@ -1,0 +1,13 @@
+{
+  "max_length": 10,
+  "min_generation_length": 5,
+  "max_generation_length": 10,
+  "valid_amino_acids": "ACDEFGHIKLMNPQRSTVWY",
+  "split": {
+    "train": 0.8,
+    "valid": 0.1,
+    "test": 0.1,
+    "seed": 42
+  },
+  "descriptor_interval_quantiles": [0.10, 0.25, 0.50, 0.75, 0.90]
+}
